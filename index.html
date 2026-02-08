@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhiram Gollapalli - Full Stack Developer</title>
+
+    <meta
+      name="description"
+      content="Portfolio of Abhiram Gollapalli - Full Stack Developer skilled in React, Node.js, TypeScript, and modern web technologies."
+    />
+    <meta
+      name="keywords"
+      content="Abhiram Gollapalli, Full Stack Developer, MERN, React, Node, JavaScript, Portfolio"
+    />
+    <meta name="author" content="Abhiram Gollapalli" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+  <canvas id="particles"></canvas>
+  <div id="progressBar"></div>
+
+  <body>
+    <div class="floating-shape"></div>
+    <div class="floating-shape"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <!-- Dark Mode Toggle -->
+        <div class="theme-toggle">
+          <button id="theme-btn">🌙 Dark Mode</button>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="glitch">ABHIRAM GOLLAPALLI</h1>
+
+            <!-- <p class="subtitle">
+              Full Stack Developer • MERN Stack • Problem Solver
+            </p> -->
+
+            <p class="subtitle">
+              <span id="typed"></span>
+            </p>
+
+            <p class="bio">
+              Driven full-stack developer focused on building impactful digital
+              products that are fast, user-friendly, and reliable.
+            </p>
+
+            <div class="cta-buttons">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+
+              <!-- NEW: Resume Download -->
+              <a href="Abhiram_Resume.pdf" download class="btn btn-secondary">
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="profile-frame">
+              <img src="profile.jpg" alt="Abhiram" class="profile-photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">ABOUT ME</h2>
+
+        <div class="about-grid">
+          <div class="about-card card-yellow">
+            <h3>Education</h3>
+            <p><strong>Amrita Vishwa Vidyapeetham</strong></p>
+            <p>B.Tech in Computer Science & Engineering</p>
+            <p>CGPA: 9.08 / 10</p>
+            <p>Expected Graduation: 2026</p>
+          </div>
+
+          <div class="about-card card-cyan">
+            <h3>Developer</h3>
+            <p>Full Stack Web Developer</p>
+            <p>MERN Stack Specialist</p>
+            <p>Passionate about building scalable apps</p>
+          </div>
+
+          <div class="about-card card-pink">
+            <h3>Focus Areas</h3>
+            <p>Backend Development</p>
+            <p>Real-time Applications</p>
+            <p>Secure Web Platforms</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <!-- <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">TECH STACK</h2>
+
+        <div class="skills-grid">
+          <div class="skill-tag">Java</div>
+          <div class="skill-tag">JavaScript</div>
+          <div class="skill-tag">TypeScript</div>
+          <div class="skill-tag">React.js</div>
+          <div class="skill-tag">Next.js</div>
+          <div class="skill-tag">Node.js</div>
+          <div class="skill-tag">Express.js</div>
+          <div class="skill-tag">MongoDB</div>
+          <div class="skill-tag">PostgreSQL</div>
+          <div class="skill-tag">Tailwind CSS</div>
+          <div class="skill-tag">Prisma</div>
+          <div class="skill-tag">JWT</div>
+          <div class="skill-tag">Stripe</div>
+          <div class="skill-tag">Socket.io</div>
+          <div class="skill-tag">Git & GitHub</div>
+        </div>
+      </div>
+    </section> -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">TECH STACK</h2>
+
+        <div class="skills-grid">
+          <div class="skill-tag"><i class="fab fa-java"></i> Java</div>
+
+          <div class="skill-tag"><i class="fab fa-js"></i> JavaScript</div>
+
+          <div class="skill-tag"><i class="fab fa-react"></i> React.js</div>
+
+          <div class="skill-tag"><i class="fab fa-node"></i> Node.js</div>
+
+          <div class="skill-tag"><i class="fas fa-database"></i> MongoDB</div>
+
+          <div class="skill-tag">
+            <i class="fas fa-database"></i> PostgreSQL
+          </div>
+
+          <div class="skill-tag"><i class="fab fa-git-alt"></i> Git</div>
+
+          <div class="skill-tag"><i class="fab fa-github"></i> GitHub</div>
+
+          <div class="skill-tag"><i class="fab fa-html5"></i> HTML5</div>
+
+          <div class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</div>
+
+          <div class="skill-tag"><i class="fab fa-node-js"></i> Express.js</div>
+
+          <div class="skill-tag"><i class="fas fa-bolt"></i> Socket.io</div>
+
+          <div class="skill-tag"><i class="fas fa-shield-alt"></i> JWT</div>
+
+          <div class="skill-tag"><i class="fas fa-credit-card"></i> Stripe</div>
+
+          <div class="skill-tag">
+            <i class="fas fa-paint-brush"></i> Tailwind CSS
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skill-levels">
+      <div class="container">
+        <h2 class="section-title">SKILL LEVELS</h2>
+
+        <div class="bar">
+          <p>JavaScript</p>
+          <div class="progress"><div class="fill" data-width="90%"></div></div>
+        </div>
+
+        <div class="bar">
+          <p>React.js</p>
+          <div class="progress"><div class="fill" data-width="85%"></div></div>
+        </div>
+
+        <div class="bar">
+          <p>Node.js</p>
+          <div class="progress"><div class="fill" data-width="80%"></div></div>
+        </div>
+
+        <div class="bar">
+          <p>MongoDB</p>
+          <div class="progress"><div class="fill" data-width="75%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cube-section">
+      <div class="container">
+        <h2 class="section-title">TECH CUBE</h2>
+
+        <div class="cube-container">
+          <div class="cube">
+            <div class="face">React</div>
+            <div class="face">Node</div>
+            <div class="face">MongoDB</div>
+            <div class="face">JS</div>
+            <div class="face">HTML</div>
+            <div class="face">CSS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">PROJECTS</h2>
+
+        <div class="projects-grid">
+          <div class="project-item">
+            <h3>BillForge – Invoicing System</h3>
+            <p><strong>Tech:</strong> Next.js, Stripe, Clerk Auth</p>
+            <p>
+              Multi-tenant invoicing system supporting subscriptions and
+              payments.
+            </p>
+            <button onclick="openModal('BillForge')">View Details</button>
+
+            <div class="project-links">
+              <a href="https://github.com/yourgithub/billforge" target="_blank">
+                GitHub
+              </a>
+              <a href="https://billforge.vercel.app" target="_blank">
+                Live Demo
+              </a>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <h3>VaultDrop – Secure File Sharing</h3>
+            <p><strong>Tech:</strong> Node, Express, MongoDB</p>
+            <p>
+              Secure file sharing with expiring links and email notifications.
+            </p>
+            <button
+              onclick="openModal('VaultDrop: Secure file sharing with expiring links and email alerts')"
+            >
+              View Details
+            </button>
+
+            <div class="project-links">
+              <a href="https://github.com/yourgithub/vaultdrop" target="_blank">
+                GitHub
+              </a>
+              <a href="https://vaultdrop.herokuapp.com" target="_blank">
+                Live Demo
+              </a>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <h3>Blabbio – Real-Time Chat</h3>
+            <p><strong>Tech:</strong> MERN, Socket.io</p>
+            <p>
+              Real-time chat application with group chats and typing indicators.
+            </p>
+            <button
+              onclick="openModal('Blabbio: Real-time chat app using MERN and Socket.io')"
+            >
+              View Details
+            </button>
+
+            <div class="project-links">
+              <a href="https://github.com/yourgithub/blabbio" target="_blank">
+                GitHub
+              </a>
+              <a href="https://blabbio.vercel.app" target="_blank">
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+      <div class="container">
+        <h2 class="section-title">MY JOURNEY</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>2022</h3>
+              <p>Started B.Tech at Amrita Vishwa Vidyapeetham</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>2023</h3>
+              <p>Explored Web Development & MERN Stack</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>2024</h3>
+              <p>Built Blabbio Real-Time Chat Application</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>2025</h3>
+              <p>Developed BillForge & VaultDrop</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <h2 class="section-title">ACHIEVEMENTS</h2>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <h3 class="count" data-target="10">0</h3>
+            <p>Projects Built</p>
+          </div>
+
+          <div class="stat">
+            <h3 class="count" data-target="5000">0</h3>
+            <p>Lines of Code</p>
+          </div>
+
+          <div class="stat">
+            <h3 class="count" data-target="3">0</h3>
+            <p>Major Projects</p>
+          </div>
+
+          <div class="stat">
+            <h3 class="count" data-target="100">0</h3>
+            <p>GitHub Commits</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="container">
+        <h2 class="section-title">WHAT I DO</h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Frontend Development</h3>
+            <p>
+              Building interactive and responsive UI using React and Next.js
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Backend Development</h3>
+            <p>Secure APIs using Node.js, Express and Databases</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Real-Time Apps</h3>
+            <p>Socket.io based real-time scalable applications</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fun">
+      <div class="container">
+        <h2 class="section-title">FUN FACTS</h2>
+
+        <div class="services-grid">
+          <div class="service-card">I love building real-time apps</div>
+          <div class="service-card">Linux & Open Source Enthusiast</div>
+          <div class="service-card">Debugging is my superpower</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section>
+      <h2 class="section-title">GITHUB ACTIVITY</h2>
+      <img src="https://ghchart.rshah.org/gollapalliabhiram" />
+    </section> -->
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">GET IN TOUCH</h2>
+
+        <div class="contact-wrapper">
+          <!-- Social Links (Existing) -->
+          <div class="contact-grid">
+            <a
+              href="https://linkedin.com/in/abhiramgollapalli"
+              class="contact-card card-linkedin"
+              target="_blank"
+            >
+              <h3>LinkedIn</h3>
+              <p>@abhiramgollapalli</p>
+            </a>
+
+            <a
+              href="https://github.com/gollapalliabhiram"
+              class="contact-card card-github"
+              target="_blank"
+            >
+              <h3>GitHub</h3>
+              <p>@gollapalliabhiram</p>
+            </a>
+
+            <a
+              href="mailto:gollapalliabhiram30@gmail.com"
+              class="contact-card card-email"
+            >
+              <h3>Email</h3>
+              <p>gollapalliabhiram30@gmail.com</p>
+            </a>
+          </div>
+
+          <!-- NEW: Contact Form -->
+          <form id="contactForm" class="contact-form fade-in">
+            <h3>Send Me a Message</h3>
+
+            <input type="text" placeholder="Your Name" required />
+
+            <input type="email" placeholder="Your Email" required />
+
+            <textarea placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p id="form-msg"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 Abhiram Gollapalli</p>
+    </footer>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <p id="modal-text"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
